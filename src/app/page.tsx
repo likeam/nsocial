@@ -12,16 +12,7 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="">
-      <SignedOut>
-        <SignInButton />
-        <SignUpButton mode="modal">
-          <Button className="">Sign Up</Button>
-        </SignUpButton>
-      </SignedOut>
-      <SignedIn>
-        <UserButton />
-      </SignedIn>
-      <ModeToggle />
+      <h1>Home</h1>
     </div>
   );
 }
